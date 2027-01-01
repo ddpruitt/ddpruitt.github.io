@@ -7,7 +7,7 @@ tags:
 
 ## Debugging NuGet Packages with Source Link
 
-Reference: [Improved .NET Debugging Experience with Source Link - NDepend]([https://blog.ndepend.com/improved-net-debugging-experience-with-source-link/](https://blog.ndepend.com/improved-net-debugging-experience-with-source-link/))
+Reference: [Improved .NET Debugging Experience with Source Link - NDepend](https://blog.ndepend.com/improved-net-debugging-experience-with-source-link/)
 
 > Source Link is language, IDE and source-control agnostic. Source Link can be used from debugging sessions done through Visual Studio, VS Code or Rider IDE.
 
